@@ -1,0 +1,108 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Josefin Sans", sans-serif;
+  background: hsl(0, 100%, 98%);
+}
+
+
+.container {
+  display: flex;
+  flex-direction: column;
+}
+
+.left {
+  display: flex;
+  flex-direction: column;
+  padding: 2.5rem 2rem;
+  gap: 2rem;
+  text-align: center;
+}
+
+.logo img {
+  width: 120px;
+}
+
+.imagebox img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.content h1 {
+  font-size: 2.2rem;
+  letter-spacing: 0.35rem;
+}
+
+.highlight {
+  color: hsl(0, 36%, 70%);
+  font-weight: 300;
+}
+
+.content p {
+  margin-top: 1rem;
+  color: hsl(0, 36%, 70%);
+}
+
+.emailbutton {
+  display: flex;
+  border: 1px solid hsl(0, 36%, 70%);
+  border-radius: 50px;
+  height: 55px;
+  overflow: hidden;
+  width: 100%;
+}
+
+.emailbutton input {
+  flex: 1;
+  border: none;
+  padding: 0 1.5rem;
+  outline: none;
+}
+
+.iconbox {
+  width: 60px;
+  background: linear-gradient(135deg, hsl(0, 80%, 86%), hsl(0, 74%, 74%));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.desktop-img {
+  display: none;
+}
+
+
+@media (min-width: 1024px) {
+
+  .container {
+    display: grid;
+    grid-template-columns: 55% 45%;
+    height: 100vh;
+  }
+
+  .left {
+    text-align: left;
+    justify-content: center;
+    padding: 6rem;
+  }
+
+  .imagebox {
+    display: none;
+  }
+
+  .desktop-img {
+    display: block;
+    height: 100vh;
+  }
+
+  .desktop-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+}
